@@ -1,5 +1,13 @@
 # Qt-SmartDashboard - 智能仪表盘监控系统
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-11/14-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Qt-5.15-41CD52?logo=qt&logoColor=white" alt="Qt"/>
+  <img src="https://img.shields.io/badge/CMake-3.14-064F8C?logo=cmake&logoColor=white" alt="CMake"/>
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License"/>
+  <img src="https://img.shields.io/badge/Platform-Cross--Platform-blue" alt="Cross Platform"/>
+</p>
+
 ## 项目介绍
 
 Qt-SmartDashboard 是一个基于 Qt5 的工控风格智能仪表盘监控软件，用于实时监控和显示 STM32 设备上报的传感器数据。软件支持串口通信、实时曲线图表、自定义仪表盘控件、数据记录与回放等功能，适用于工业自动化、环境监测、设备调试等场景。
@@ -227,4 +235,4 @@ MIT License
 
 ## 作者
 
-Qt-SmartDashboard 开发团队
+蔡浩宇 (Cai Haoyu) · [GitHub](https://github.com/jun-chy)
