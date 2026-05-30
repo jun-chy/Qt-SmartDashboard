@@ -1,0 +1,51 @@
+# 构建产物
+build/
+cmake-build-*/
+out/
+*.pro.user
+*.pro.user.*
+moc_*
+ui_*
+qrc_*
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.pdb
+*.ilk
+*.d
+
+# IDE 配置文件
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+CMakeSettings.json
+.clang-format
+CMakeLists.txt.user*
+
+# Qt 特定
+*.qm
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 日志文件
+logs/
+*.csv
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 包管理
+node_modules/
